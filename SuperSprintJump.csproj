@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>SuperSprintJump</AssemblyName>
+    <RootNamespace>SuperSprintJump</RootNamespace>
+    <Version>2.1.0</Version>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <SPTPath Condition="'$(SPTPath)' == ''">D:\EFT5</SPTPath>
+    <SPTBepInExPath>$(SPTPath)\BepInEx</SPTBepInExPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(SPTBepInExPath)\core\BepInEx.Core.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\BepInEx.Unity.IL2CPP.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\BepInEx.Unity.Common.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\Il2CppInterop.Runtime.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\Il2CppInterop.Common.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\0Harmony.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\core\SemanticVersioning.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\plugins\sptushonka\SPTushonka.Common.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\plugins\sptushonka\SPTushonka.Reflection.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\plugins\sptushonka\ConfigurationManager\BepInEx.KeyboardShortcut.dll" Private="false" />
+    <Reference Include="$(SPTBepInExPath)\interop\*.dll" Private="false" />
+  </ItemGroup>
+</Project>
